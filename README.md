@@ -37,7 +37,7 @@ Trois jeux de données **Our World in Data**, licence **CC BY 4.0** :
 - **Agrégats à exclure :** continents, groupes de revenu et zones de la Banque mondiale (codes `OWID_*` et `WB_*`).
 - **Exception à ne pas rater : le Kosovo** (`OWID_KOS`). Son code commence comme ceux des agrégats, mais c'est un vrai territoire — il est gardé, puis exclu seulement parce qu'il lui manque une donnée pour 2021 (pas parce que c'est un agrégat).
 
-## Conclusion (2–3 phrases)
+## Conclusion
 
 Les pays mieux électrifiés ont, en moyenne, une mortalité des moins de 5 ans nettement plus faible, et cette relation reste statistiquement significative même en séparant les pays par niveau de richesse. Mais la pente de cette relation change selon le niveau de PIB par habitant, ce qui montre que la richesse d'un pays modère fortement ce lien : l'électricité seule ne suffit probablement pas à expliquer, ni à reproduire, les baisses de mortalité observées dans les pays riches. Haïti (47,2 % d'accès à l'électricité, 5,81 décès pour 100 naissances) fait légèrement mieux que ce que prédit la tendance mondiale pour son niveau d'électrification.
 
